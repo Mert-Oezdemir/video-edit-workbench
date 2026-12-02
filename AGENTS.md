@@ -12,6 +12,12 @@ or a licensed Piper model is provided. `edit` is quick trim/reframe/silence
 clean-up, not the full word-accurate human-reviewed EDL engine below.
 Optional catalog entries are not silently installed.
 
+For original animated faceless Shorts, activate the faceless-shorts skill or read
+[integrations/faceless-animation/README.md](integrations/faceless-animation/README.md).
+It supplies pixel and Blender starter scripts. Follow its actual render and QA
+procedure, adapt the scene code to the topic, and deliver a real preview when
+execution is available; never present the generic demo as a custom final.
+
 Any coding or tool-capable AI can use this repository. The editing engine is
 provider-neutral; no Claude dependency or mandatory paid API.
 
