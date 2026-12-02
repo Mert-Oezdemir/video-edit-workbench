@@ -45,7 +45,7 @@ Son komuttan sonra izinli sahne MP4'lerini yeni projenin src/ klasörüne kopyal
 
 ## Sürümün sınırları
 
-- Başlangıç betikleri gerçek kod içerir; bu değişiklik sırasında Blender/FFmpeg ile uçtan uca render doğrulanmadı. Yerel testleri ve aşağıdaki smoke testlerini çalıştırmadan hazır ilan etme.
+- Piksel duman testi 2026-12-02: Linux ortamında Git blob SHA 7e3abcfe7effbfd7449a50435c3170dbf541d9a6 ile birebir eşleşen betik çalıştı; deterministik/değişen kareler, 1 sn 1080x1920 30 fps MP4, FFmpeg tam decode ve üzerine yazmayı reddetme doğrulandı (çıktı SHA256 75f6982a3c34a56a41a235c3e236ce926217cb2574f667d943e7e6f656369392). Bu test sesli bir Short veya tüm repo testleri değildir. Blender kurulu olmadığı için 2D/3D render doğrulanmadı; hedef bilgisayarda smoke testlerini çalıştır.
 - Otomatik konudan sahne koduna çeviren bağımsız LLM servisi, gelişmiş karakter rig'i, lip-sync, GPU kurulum veya hazır ücretli hesap yok. Ajanın kod yazma ve yerel shell erişimi gerekir; yalnızca sohbet varsa dosyaları ve komutları kullanıcıya ver.
 - Higgsfield, Meshy, ElevenLabs veya OpenAI API ancak açık maliyet ve veri aktarımı onayıyla ayrı değerlendirilebilir; ücretsiz rotada kullanılmaz.
 - Ana repo testleri: python -m unittest discover -s tests -v. Gerçek Blender duman testi yukarıdaki komutla. Sadece test dosyası var diye test geçti denmez.
