@@ -1,6 +1,6 @@
 # ChatGPT / Codex / Claude Code ile yüzsüz Shorts üretimi
 
-Durum: **Mevcut yerel üretim komutlarına bağlı çalışma rehberi ve geliştirme planı.** Yeni bir video motoru, MCP bağlantısı veya test edilmiş bulut entegrasyonu değildir.
+Durum: **Mevcut yerel üretim komutlarına bağlı çalışma rehberi ve geliştirme planı.** [Çalıştırılabilir animasyon başlangıçları ve ajan uygulama kılavuzu](../integrations/faceless-animation/README.md) bu rehberi tamamlar. Yeni bir genel amaçlı video motoru, MCP bağlantısı veya test edilmiş bulut entegrasyonu değildir.
 
 ## Amaç ve kaynak
 
@@ -66,9 +66,9 @@ python workbench.py faceless --project jobs/faceless-002 --script src/script.txt
 | Stil | Önerilen uygulama | Gerçek durum |
 |---|---|---|
 | Kinetik yazı / fotoğraf | Workbench FFmpeg; isteğe bağlı yerel grafik | Temel komut hazır. |
-| 8-bit piksel | Özgün piksel grafikler + kodla kare animasyonu (Python veya Canvas); yerel MP4 | Ayrı renderer yazılması veya hazır yerel klip gerekir; otomatik adapter yok. |
+| 8-bit piksel | Özgün piksel grafikler + kodla kare animasyonu (Python veya Canvas); yerel MP4 | Yerel pixel.py başlangıcı eklendi; konuya özel sahne kodu ve gerçek render doğrulaması gerekir. |
 | 2D çöp adam + 3D ortam | Blender'da basit geometrik sahne ve 2D düzlem/çizim; kamera keyframe | [video-uretim-atolyesi Blender entegrasyonu](https://github.com/Mert-Oezdemir/video-uretim-atolyesi/tree/main/integrations/blender-higgsfield) ayrı projedir. |
-| Tam 3D | Blender Python ile özgün nesneler, ışık, kamera; yerel render | Blender kurulumu, render ve donanım kontrolü gerekli. |
+| Tam 3D | Blender Python ile özgün nesneler, ışık, kamera; yerel render | Yerel blender_scene.py başlangıcı eklendi; Blender kurulumu, render ve donanım kontrolü gerekli. |
 | Hareketli grafik | [prompt-motion-studio](https://github.com/Mert-Oezdemir/prompt-motion-studio) veya yerel HyperFrames | Ayrı renderer; Remotion lisansı uygun olmalı, ücretli Pro özellikleri kapalı. |
 | AI görsel/video | İsteğe bağlı izinli ChatGPT görselleri (manuel aktarım) veya yerel ComfyUI | Hesap limitleri, donanım, model lisansı; zorunlu değil. Higgsfield, Meshy, ElevenLabs ücretli servisleri varsayılan kapalı. |
 
@@ -92,7 +92,7 @@ python scripts/produce.py --project jobs/animated-001 final --approve-preview SH
 ## D — Geliştirme sırası (henüz uygulanmış özellikler değil)
 
 - P0: Var olan yerel faceless komutu ve reviewed manifest ile ilk Türkçe örneği üret; sohbet/Codex/Claude çıktılarının aynı dosya sözleşmesine uyduğunu doğrula.
-- P1: Özgün, deterministik piksel ve çöp adam animasyonu şablonları; ayrı opsiyonel renderer; standart segment çıktısı ve lisans kaydı. 10 saniyelik demo, görsel önizleme, tam decode testi.
+- P1: Piksel ve Blender çöp adam/tam 3D başlangıç betikleri eklendi; gerçek ortamda smoke render, 10 saniyelik özgün konu demosu ve görsel kalite doğrulaması henüz gerekli.
 - P2: Blender ve yerel hareketli grafik modüllerini dosya bazlı handoff ile bağla; her araç için doctor ve Windows/macOS/Linux uyumluluk notu. MCP yalnızca gerçekten gerekiyorsa sandbox'lı proje erişimiyle.
 - P3: İsteğe bağlı yerel TTS ve kelime zamanlı altyazı; ses lisansı, senkron ve sessiz fallback. Ayrı OpenAI API/Higgsfield gibi ücretli yollar ancak bütçe ve açık onayla tasarlanır; varsayılan yapılandırma değişmez.
 - P4: Seri üretim kuyruğu (başlangıçta 1, ardından en fazla 3 eşzamanlı olmayan iş), benzersiz proje kimliği, yeniden deneme ve hata raporu; yalnızca insan onaylı çıktı. Otomatik yayın yok. Ölçülebilir kalite doğrulandıktan sonra kapasite artırılır.
