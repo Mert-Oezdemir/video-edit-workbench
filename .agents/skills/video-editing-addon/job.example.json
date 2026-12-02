@@ -1,0 +1,36 @@
+{
+  "job_id": "example-turkish-reel",
+  "inputs": [
+    "/absolute/path/to/source.mov"
+  ],
+  "backend": "auto",
+  "language": "tr",
+  "platform": "instagram_reels",
+  "target_duration_seconds": null,
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": "source_compatible",
+  "dynamic_range": "SDR",
+  "quality": "high",
+  "pace": "natural",
+  "silence_candidate_seconds": 0.4,
+  "cut_padding_seconds": 0.15,
+  "captions": true,
+  "zoom_scale_range": [
+    1.05,
+    1.15
+  ],
+  "sfx": "subtle",
+  "music": {
+    "mode": "none",
+    "rights_confirmed": false,
+    "path": null
+  },
+  "loudness_lufs": -14,
+  "true_peak_dbtp": -1,
+  "preserve_originals": true,
+  "output_directory": "/absolute/path/to/new-output",
+  "allow_export": false,
+  "allow_publish": false
+}

@@ -38,3 +38,7 @@ For machine-readable inventory use `python workbench.py tools --json`; for a **n
 - **Original project retained:** AGENTS, SKILL, Python/NumPy/Whisper cutting, verification, GSAP/Three.js, EDL, original documentation.
 
 For any missing output, report the precise missing dependency/asset and give one free local alternative. Never claim completion based on a plan.
+
+## Optional Edits / agent knowledge pack
+
+For Instagram Edits, Claude/Codex MCP, Turkish caption/safe-zone and semantic zoom workflows, see [video-editing-addon](.agents/skills/video-editing-addon/README.md). Read the skill and discover live tools only if the requested task needs Edits. The nine upstream repo entries are references, not installed adapters. Use the existing Workbench commands and approval path by default. The add-on JSON job is a planning example, not a CLI manifest.

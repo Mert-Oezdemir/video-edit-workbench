@@ -1,0 +1,78 @@
+{
+  "reviewed_date": "2026-12-03",
+  "verification": "Prior public documentation research; no code execution or resolved commit pins. Recheck current upstream license and version.",
+  "repositories": [
+    {
+      "repo": "TaricaTarica/instagram-edits-agent-skills",
+      "url": "https://github.com/TaricaTarica/instagram-edits-agent-skills",
+      "role": "native stage skills",
+      "license": "MIT",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    },
+    {
+      "repo": "iamjeeth/claude-edits-skill",
+      "url": "https://github.com/iamjeeth/claude-edits-skill",
+      "role": "MCP inventory and client",
+      "license": "MIT",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    },
+    {
+      "repo": "faisalkhanzemi/insta-edits-for-claude",
+      "url": "https://github.com/faisalkhanzemi/insta-edits-for-claude",
+      "role": "optional discovery bridge",
+      "license": "verify upstream",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    },
+    {
+      "repo": "lionmir/instagram-edits-desktop-skill",
+      "url": "https://github.com/lionmir/instagram-edits-desktop-skill",
+      "role": "portable discovery reference",
+      "license": "MIT",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    },
+    {
+      "repo": "NomaDamas/oh-my-edits",
+      "url": "https://github.com/NomaDamas/oh-my-edits",
+      "role": "Mac/iPhone workflow reference",
+      "license": "Apache-2.0",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    },
+    {
+      "repo": "MakeMyClip/editor",
+      "url": "https://github.com/MakeMyClip/editor",
+      "role": "alternative editable timeline",
+      "license": "MIT",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    },
+    {
+      "repo": "BitLess246/Reelwright",
+      "url": "https://github.com/BitLess246/Reelwright",
+      "role": "structured timeline and preview",
+      "license": "verify upstream",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "role": "local media QA",
+      "license": "verify upstream",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    },
+    {
+      "repo": "RFingAdam/rushcut",
+      "url": "https://github.com/RFingAdam/rushcut",
+      "role": "optional multi-backend MCP",
+      "license": "AGPL-3.0",
+      "install_automatically": false,
+      "integration_status": "reference_only"
+    }
+  ]
+}

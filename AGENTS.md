@@ -57,3 +57,7 @@ provider-neutral; no Claude dependency or mandatory paid API.
 
 The optional tool catalog is advice, not pre-installed features. Keep the
 existing pipeline and use advanced tools only for the concrete job.
+
+## Optional Instagram Edits MCP skill
+
+For explicitly requested Edits/MCP or advanced Reels work, read [.agents/skills/video-editing-addon/SKILL.md](.agents/skills/video-editing-addon/SKILL.md) and its references. This is an advisory, additive skill; local Workbench remains the default. No automatic installation, network upload, extra spend or native timeline support is implied. Existing editorial intake, source preservation and user preview approval requirements take precedence.
