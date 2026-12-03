@@ -38,6 +38,8 @@ python workbench.py shorts --project my-videos --input src/recording.mp4 --use-w
 
 ### B) Yüz göstermeden sıfırdan Shorts
 
+ChatGPT sohbeti, Codex ve Claude Code için ortak [yüzsüz Shorts üretim rehberini](reference/faceless-shorts-agents-tr.md) kullanabilirsin.
+
 `my-videos/src/script.txt` içine birden çok paragraf (sahneler) koy veya `examples/faceless/script.txt` dosyasını kopyala.
 
 ```sh

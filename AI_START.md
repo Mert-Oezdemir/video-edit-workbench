@@ -4,6 +4,8 @@ Read the [agent capabilities map](reference/agent-capabilities.md) to choose bet
 
 Read this file first, then [AGENTS.md](AGENTS.md), then the relevant mode guide in [QUICKSTART_TR.md](QUICKSTART_TR.md). This repo includes **real runnable local starter modes** plus optional third-party catalog entries. Do not confuse advisory tool plans with installed renderers.
 
+For original faceless Shorts, read the [ChatGPT / Codex / Claude Code workflow (TR)](reference/faceless-shorts-agents-tr.md): shared prompt, executable local baseline, optional animation handoffs and roadmap. The optional [animation starters](integrations/faceless-animation/README.md) include procedural pixel and Blender scripts; adapt them to the story and verify actual renders. Codex and Claude skill entrypoints are included. No live MCP integration is claimed.
+
 ## Command router
 
 | User's intent | Executable baseline | Hard limitation |
