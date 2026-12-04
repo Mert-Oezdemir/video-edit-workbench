@@ -94,6 +94,27 @@ class WorkbenchCliTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             safe_output(self.root, "src/overwrite.mp4")
 
+    def test_output_path_rejects_redirected_output_directory(self):
+        out = self.root / "out"
+        outside = Path(self.tmp.name) / "outside"
+        outside.mkdir()
+        out.rmdir()
+        for target in (outside, self.root / "src"):
+            with self.subTest(target=target):
+                try:
+                    out.symlink_to(target, target_is_directory=True)
+                except (OSError, NotImplementedError) as exc:
+                    self.skipTest(f"Directory symlinks unavailable: {exc}")
+                try:
+                    with self.assertRaises(ValueError):
+                        safe_output(self.root, "out/new.mp4")
+                    self.assertFalse((target / "new.mp4").exists())
+                finally:
+                    out.unlink()
+        out.mkdir()
+        self.assertEqual(safe_output(self.root, "out/new.mp4"),
+                         (out / "new.mp4").resolve())
+
     def test_source_media_command_never_overwrites(self):
         cmd = video_cmd(self.root / "src/a.mp4", self.root / "out/a.mp4",
                         start=1, end=3, orientation="portrait")
