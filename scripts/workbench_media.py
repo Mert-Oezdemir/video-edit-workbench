@@ -41,7 +41,10 @@ def local_file(root, value, allowed):
 def safe_output(root, value):
     path = Path(value).expanduser()
     path = (path if path.is_absolute() else root / path).resolve()
-    base = (root / "out").resolve()
+    expected_base = root.resolve() / "out"
+    base = expected_base.resolve()
+    if base != expected_base:
+        raise ValueError("Project out/ must not redirect to another directory")
     if path == base or not inside(path, base):
         raise ValueError("Output must be inside project/out/")
     if path.exists():
