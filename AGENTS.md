@@ -61,3 +61,6 @@ existing pipeline and use advanced tools only for the concrete job.
 ## Optional Instagram Edits MCP skill
 
 For explicitly requested Edits/MCP or advanced Reels work, read [.agents/skills/video-editing-addon/SKILL.md](.agents/skills/video-editing-addon/SKILL.md) and its references. This is an advisory, additive skill; local Workbench remains the default. No automatic installation, network upload, extra spend or native timeline support is implied. Existing editorial intake, source preservation and user preview approval requirements take precedence.
+
+## Optional generative media
+For any new generative image/video task, follow the mandatory dynamic model selection and preview-to-final gate in [SKILL.md](SKILL.md). This does not add AI calls to routine local editing or override local-first/privacy rules.
