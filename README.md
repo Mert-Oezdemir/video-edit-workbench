@@ -4,6 +4,8 @@
 
 **<a href="QUICKSTART_TR.md">🇹🇷 Türkçe hızlı başlangıç</a> · [AI ajanı için başlangıç](AI_START.md) · [Ücretsiz araç kataloğu](reference/free-video-tool-stack.md) · [Tüm örnekler](examples/README.md)**
 
+**Yeni rehber:** [ChatGPT / Codex / Claude Code ile yüzsüz Shorts](reference/faceless-shorts-agents-tr.md) — ortak üretim promptu, ücretsiz yerel yol, piksel/2D/3D animasyon seçenekleri ve geliştirme planı.
+
 ## 30 saniyede nasıl kullanılır?
 
 Python 3.10+ ve yerel **FFmpeg/FFprobe** kur. Depoyu indirip sağlık kontrolü ve proje başlat:
